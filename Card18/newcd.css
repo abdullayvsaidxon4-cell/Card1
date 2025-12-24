@@ -1,0 +1,185 @@
+body{
+    background: linear-gradient(to right, red, yellow);
+}
+/* html, body{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+} */
+.block{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.ph{
+    width: 100px;
+    position: absolute;
+    left: -100px;
+    transition: left 1.5s ease;
+
+}
+.card:hover .ph{
+    left: 120px;
+    transition: left 1.5s ease;
+}
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 300px;
+    border: 1.5px solid gray;
+    padding: 20px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.tx{
+    font-size: 30px;
+    color: darkgreen;
+}
+.txt{
+    margin-left: 20px;
+    text-decoration: none;
+    color: darkgreen;
+}
+.txt:hover{
+    border-bottom: 1px solid rgb(124, 123, 123);
+    border-top: 1px solid rgb(143, 143, 143);
+    color: darkred;
+    transition: 0.7s;
+}
+.block1{
+    display: flex;
+    align-content: center;
+    justify-content: space-around;
+    margin-top: 150px;
+    /* border: 3px solid red; */
+    padding: 20px;
+    /* height: 700px; */
+    gap: 20px;
+}
+.card1{
+    /* padding: 15px; */
+    background-image: url(https://www.hdwallpapers.in/download/car_lamborghini_huracan_race_car_4k_hd_cars-HD.jpg);
+    background-position: none;
+    background-repeat: initial;
+    background-size: cover;
+    border-radius: 15px;
+    width: 600px;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+.cardd1{
+    background-image: url(https://www.bmw-m.com/content/dam/bmw/marketBMW_M/www_bmw-m_com/fastlane/motorsport/2025/wallpaper/bmw-m4-gt3-evo-4k-04.jpg);
+    background-position: none;
+    background-repeat: initial;
+    background-size: cover;
+}
+.cardd2{
+    background-image: url(https://external-preview.redd.it/CUS-oRzqBenMDEkioe83qJeamSxutPO-3zpTQem05RQ.jpg?width=640&crop=smart&auto=webp&s=e88b6413b3d0fc8f508aee725453d40d780335e3);
+    background-position: none;
+    background-repeat: initial;
+    background-size: cover;
+}
+.card2{
+    background-image: url(https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2077750/0ba8cb00291ed4594857cd025ad0b86a7a280615/page_bg_raw.jpg?t=1766431546);
+     background-position: none;
+    background-repeat: initial;
+    background-size: cover;
+    border-radius: 15px;
+    width: 600px;
+    height: 500px;
+    position: absolute;
+    top: 500px;
+    transition:top 2.5s ease;
+    color: white;
+}
+.card1:hover .card2{
+    top: 0px;
+    transition:top 2.5s ease;
+}
+.tx1{
+    text-align: center;
+    font-size: 40px;
+    color: rgba(53, 53, 53, 0.589);
+}
+.tx2{
+    text-align: center;
+    font-size: 30px;
+    color: rgba(89, 0, 255, 0.562);
+    margin-top: 40px;
+}
+span{
+    font-size: 20px;
+}
+.txt1{
+    margin-left: 200px;
+    font-size: 13px;
+    color: rgba(228, 102, 0, 0.719);
+}
+.bt1{
+    border: none;
+    border-radius: 5px;
+    background: #4277af9c;
+    height: 20px;
+    color: rgb(255, 255, 255) ;
+}
+.bt2{
+    margin-left: 270px;
+    margin-top: 30px;
+  padding: 10px;
+  color: whitesmoke;
+  background: none;
+  border: 2px outset red;
+  border-radius: 10px;
+  width: 120px;
+    transition: background 0.7s all;
+}
+.bt2:hover{
+    background: rgba(255, 0, 0, 0.575);
+    /* border: none; */
+    transition: background 0.7s ease;
+    color: black;
+}
+.bt{
+    margin-left: 20px;
+    border: none;
+    color: white;
+    background: linear-gradient(to left, #9982aff3, #123addff);
+    padding: 10px;
+    border-radius: 10px;
+    width: 120px;
+}
+.bt:hover{
+    background: linear-gradient(to right, #9982aff3, #123addff);
+    transition:  1.2s;
+}
+.cardd3{
+     background-image: url(https://toppng.com/uploads/preview/dodge-challenger-dodge-challenger-sports-car-race-11570440906lqwmpdjkq6.jpg);
+     background-position: none;
+    background-repeat: initial;
+    background-size: cover;
+}
+.xt{
+    color: black;
+}
+.tx3{
+    color: rgb(105, 105, 105);
+}
+.cardd4{
+     background-image: url(https://c4.wallpaperflare.com/wallpaper/956/868/1012/car-nissan-race-cars-road-wallpaper-preview.jpg);
+     background-position: none;
+    background-repeat: initial;
+    background-size: cover;
+}
+.card1:hover{
+    box-shadow: 0px 10px 30px 0px black;
+    transition: 0.7s;
+}

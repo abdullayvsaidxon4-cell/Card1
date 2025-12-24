@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login in Sign in</title>
+    <link referrerpolicy="icon" href="https://wallpapers-clan.com/wp-content/uploads/2024/06/racing-car-night-speed-desktop-wallpaper-preview.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="block blockc">
+        <div class="card">
+            <div class="card1 cardd1">
+                <p class="tx0">Login in</p>
+                <label class="txt">Email</label>
+                <input class="bt" type="email">
+                <br>
+                <label class="txt">Passwork</label>
+                <input type="password" class="bt">
+                <br><br>
+               <form action="newcd.html">
+                <button class="bt2">Ready</button>
+                </form>
+            </div>
+            <div class="card1 cardd2">
+                <p class="tx0">Sign in</p>
+                <label class="txt">Account</label>
+                <input class="bt" type="email">
+                <br>
+                <label class="txt">Passwork</label>
+                <input type="password" class="bt">
+                <br>
+                <label class="txt">Passwork</label>
+                <input type="password" class="bt">
+                <br>
+                <label class="txt">Username</label>
+                <input class="bt" type="text">
+                <br><br>
+                <form action="newcd.html">
+                <button class="bt2">Ready</button>
+                </form>
+            </div>
+            <div class="card2">
+                <label class="txt1">Sign in</label>
+                <form action="https://youtube.com/" method="get">
+                <button class="bt1" type="button">Sumbit</button>
+            </form>
+            </div>
+            <div class="card3">
+                <label class="txt1">Login in</label>
+                <button class="bt1" type="button">Sumbit</button>
+            </div>
+        </div>
+    </div>
+    <div class="block b">
+        <div class="div">
+            <button class="bt3">Login</button>
+        </div>
+        <div class="div">
+            <button class="bt4">Sign</button>
+        </div>
+    </div>
+    <script>
+const btnLogin = document.querySelector('.bt4');
+const btnSign = document.querySelector('.bt3');
+
+const cardSign = document.querySelector('.card2');
+const cardLogin = document.querySelector('.card3');
+
+btnLogin.addEventListener('click', () => {
+    cardSign.classList.add('hide-right');   // card2 yo‘qoladi
+    cardLogin.classList.remove('hide-left'); // card3 chiqadi
+});
+
+btnSign.addEventListener('click', () => {
+    cardLogin.classList.add('hide-left');   // card3 yo‘qoladi
+    cardSign.classList.remove('hide-right'); // card2 chiqadi
+});
+
+// Submit bosilganda hammasi qaytsin
+document.querySelectorAll('.bt1').forEach(btn => {
+    btn.addEventListener('click', () => {
+        cardSign.classList.remove('hide-right');
+        cardLogin.classList.remove('hide-left');
+    });
+});
+document.getElementById('tgForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById('name').value;
+    const msg = document.getElementById('message').value;
+    const fullText = `🚀 Yangi xabar!\n\nIsm: ${name}\nXabar: ${msg}`;
+
+    // 1. Botga xabar yuborish qismi
+    fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            chat_id: chatId,
+            text: fullText,
+            parse_mode: "HTML"
+        })
+    }).then(response => {
+        if(response.ok) {
+            // 2. Muvaffaqiyatli yuborilgach, profilga yo'naltirish
+            window.location.href = "https://t.me/Saidxon0808"; 
+        } else {
+            alert("Xatolik yuz berdi!");
+        }
+    });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+body{
+    background: rgba(36, 33, 33, 0.678);
+}
+.block{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 120px;
+}
+.card{
+    background: linear-gradient(to right, blue, green);
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+    width: 500px;
+    height: 300px;
+}
+.tx{
+    text-align: center;
+    font-size: 40px;
+}
+.tx::after {
+    content: "✅";
+    margin-left: 8px; 
+    display: inline-block; 
+}
+form{
+    margin-left: 200px;
+}
+.bt{
+    padding: 10px;
+    border: none;
+    color: white;
+    background: rgba(255, 255, 0, 0.521);
+    width: 120px;
+    border-radius: 10px;
+}
+.card:hover{
+    box-shadow: -0px 0px 40px 0px red;
+    transition: 0.9s;
+}
+.bt:hover{
+    background: darkorange;
+    transition: 0.7s;
+}
